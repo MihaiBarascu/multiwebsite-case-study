@@ -1,6 +1,6 @@
 # MultiWebsite: case study
 
-MultiWebsite is a multi-tenant website platform for small businesses. One Next.js + Payload CMS deployment serves many sites, each with its own address, content, design, languages and features (bookings, request forms, a shop). Owners edit their site in the Payload admin, or connect the AI assistant they already use (Claude, ChatGPT, Cursor and other MCP clients) and let it edit the site for them.
+MultiWebsite is a multi-tenant website platform: one Next.js + Payload CMS deployment serves many independent sites, each with its own address, content, design, languages and features (bookings, request forms, a shop). Owners edit their site in the Payload admin, or connect the AI assistant they already use (Claude, ChatGPT, Cursor and other MCP clients) and let it edit the site for them.
 
 Live demo with sample sites: **https://demo.multiwebsite.org**
 
