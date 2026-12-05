@@ -6,13 +6,15 @@ Live demo with sample sites: **https://demo.multiwebsite.org**
 
 The source code is private. This repository describes the product and the main engineering problems I worked on. The businesses shown in the demo and in the screenshots below are fictional sample sites.
 
-| Coffee roaster with a shop (desktop) | Same site on a phone |
-|---|---|
-| ![Fictional coffee roaster home page with a product and an Add button](images/coffee-shop.webp) | ![The same coffee roaster home page at phone width](images/coffee-shop-phone.webp) |
+Three sample sites, chosen to differ in layout and in what a visitor can do:
 
-| Language school | Dental clinic, dark theme |
+| Car rental: full-bleed photo with a booking card (desktop) | The same booking card on a phone |
 |---|---|
-| ![Fictional language school home page with a course picker and two photos](images/language-school.webp) | ![Fictional dental clinic home page in the dark theme with a facts panel](images/dental-clinic-dark.webp) |
+| ![Fictional car rental home page: dark full-bleed photo of a city riverside, white headline, and a card with pick-up and return dates, a service list and an "Ask for a vehicle" button](images/car-rental-desktop.webp) | ![The same car rental page at phone width: headline on the dark photo, then the pick-up and return date fields, the service list and the button, all above the fold](images/car-rental-phone.webp) |
+
+| Coffee roaster: split layout with a shop and a monthly subscription | Barber shop: centered headline with a wide photo, asking for an appointment |
+|---|---|
+| ![Fictional coffee roaster home page: large photo of a roaster on the left, headline and "See the shop" button on the right, a monthly subscription price, and a cart in the header](images/coffee-roaster-desktop.webp) | ![Fictional barber shop home page: centered headline "Haircuts and hot-towel shaves in Monti", an "Ask for a time" button and a wide photo of the shop interior](images/barber-desktop.webp) |
 
 ## Stack
 
